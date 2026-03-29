@@ -1,0 +1,582 @@
+!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cameo Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="cameo page.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+  .icon{
+
+    font-size: 25px;
+    color: white;
+    margin-right: 10px;
+}
+
+
+.inner{
+
+    background-image: url('/Images/background.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 800px;
+}
+
+
+.p1{
+
+    font-size: 90px;
+    font-weight: 100;
+    margin-top: 200px;
+    margin-bottom: 0%;
+}
+
+
+.h{
+    font-size: 50px;
+    font-weight: 400;
+    
+    
+}
+
+
+.p2{
+    font-size: 20px;
+    line-height: 2;
+}
+
+
+.hs{
+
+    font-size: 60px;
+    font-weight: 100;
+    margin-top: 70px;
+}
+
+
+.ico{
+    font-size: 30px;
+    font-weight: bold;
+    color: #17a2b8;
+    text-align: center;
+}
+
+
+.l{
+    font-size: 18px;
+}
+
+
+.form{
+    background-color: #6c757d;
+    width: 100%;
+    height: 300px;
+}
+
+
+.hs1{
+
+    font-size: 30px;
+    font-weight: 600;
+}
+
+
+
+
+.a1{
+    text-decoration: none;
+}
+
+.a1:hover{
+
+    text-underline-offset: 2;
+}
+
+.ic{
+
+    font-size: 14px;
+    color: black;
+    margin-right: 5px;
+}
+
+
+.i1{
+    font-size: 14px;
+}
+
+
+.l1:hover{
+
+    background-color: lightgray;
+}
+</style>
+  
+<body>
+
+    <!--Nav -->
+    <nav class="navbar navbar-expand-lg bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#"><i class="bi bi-camera icon"></i>Cameo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#">To the Top</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Description</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Trailer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Showcase</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white " href="#">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Reviews</a>
+                    </li>
+
+
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!--Nav end-->
+
+    <!--Part 1-->
+
+    <div class="inner">
+        <div class="d-flex flex-column justify-content-center align-items-center">
+            <p class="text-primary p1">CAMEO</p>
+            <h1 class="text-white h ">Capture every moment</h1>
+            <p class="text-white text-center p2">Create stunning photos and videos by using the built-in features for
+                enhancement. <br>
+
+                Share your best shots with your friends and the rest of the world instantly.</p>
+            <h5 class="text-white fw-bold mb-3">Download now on:</h5>
+            <div class="d-flex">
+                <button type="button" class="btn btn-primary btn-lg me-3"><i class="bi bi-apple"></i>Apple
+                    Store</button>
+                <button type="button" class="btn btn-primary btn-lg"><i class="bi bi-android2"></i>Google Play</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!--Part 2-->
+
+    <div class="outer">
+        <div class="row">
+            <div class="col-2"></div>
+            <div class="col-8">
+
+                <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                    <h1 class="hs">What is Cameo?</h1>
+                    <p class="mt-1">Cameo is an innovative camera app for both iOS and Android that lets you capture the  best moments in life
+                        either on still photos or video. Cameo have manyuseful features to enhance the photos and videos with
+                        editing tools, filters and effects. And when you're done you can easily share your result with
+                        all of
+                        your friends and the rest of the world through Instagram.
+                    </p>
+                    <p class="mt-3">Cameo has been designed from the bottom up by photography experts and award-winning
+                        app developers to
+                        make sure you get the best camera app ever  created. We are continuously improving the app
+                        with new
+                        features – this is just the beginning.</p>
+                </div>
+
+                <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                    <h1 class="hs">Cameo trailer</h1>
+                    <p>
+                        Watch our trailer video below to learn how Cameo works.
+                    </p>
+                    <iframe src="https://www.youtube.com/embed/Uq5JnknTTK8" style="height:600px;width:100%"></iframe>
+                </div>
+
+                <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                    <h1 class="hs">Cameo in action</h1>
+                    <p>
+                        Examples of how and where you can use Cameo.
+                    </p>
+                    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"> </button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item  active" data-bs-interval="3000">
+                                <img src="/Images/showcase01.jpg" class="d-block w-100" alt="...">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h1>At night</h1>
+                                    <p>Use Cameo at night when going out with friends.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="/Images/showcase02.jpg" class="d-block w-100" alt="...">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h1>Outside</h1>
+                                    <p>Use Cameo outside when hiking in the nature.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="/Images/showcase03.jpg" class="d-block w-100" alt="...">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h1>In the sun</h1>
+                                    <p>Use Cameo even with strong and direct sun.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="/Images/showcase04.jpg" class="d-block w-100" alt="...">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h1>In the distance</h1>
+                                    <p>Use Cameo to take clear photos of objects far away.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="row">
+                    <h1 class="hs text-center">Features</h1>
+                    <div class="col-3 mt-4">
+                        <div class="d-flex flex-column justify-content-center align-items-center ">
+                            <i class="bi bi-brush-fill ico"></i>
+                            <h4>Enhance your photos</h4>
+                            <p>Easily enhance your photos with a selection of editing tools, filters and effects.</p>
+                            <div class="col-6 ">
+                                <button type="button" class="btn btn-info  btn-sm">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 mt-4">
+                        <div class="d-flex flex-column justify-content-center align-items-center ">
+                            <i class="bi bi-camera-video-fill ico"></i>
+                            <h4>Also made for video</h4>
+                            <p>With Cameo you get dedicated video effects like slow motion, timelapse and transitions.
+                            </p>
+                            <div class="col-6 ">
+                                <button type="button" class="btn btn-info  btn-sm">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 mt-4">
+                        <div class="d-flex flex-column justify-content-center align-items-center ">
+                            <i class="bi bi-instagram ico"></i>
+                            <h4>Share on Instagram</h4>
+                            <p>You can easily share your photos with your friends and the rest of the world on
+                                Instragram.</p>
+                            <div class="col-6 ">
+                                <button type="button" class="btn btn-info  btn-sm">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3 mt-4">
+                        <div class="d-flex flex-column justify-content-center align-items-center ">
+                            <i class="bi bi-phone ico"></i>
+                            <h4>Works on all devices</h4>
+                            <p>Cameo works on all platforms and all devices no matter the size of your screen.</p>
+                            <div class="col-6 ">
+                                <button type="button" class="btn btn-info  btn-sm">Read More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                    <h1 class="hs">Choose your plan</h1>
+                    <div class="row mt-3">
+                        <div class="col-4">
+                            <div class="card " style="width: 21rem;">
+                                <div class="card-header text-center bg-success text-white">
+                                    <h3>Starter</h3>
+                                    <h5>Free</h5>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item l">Perfect if you only take pictures for fun.</li>
+                                    <li class="list-group-item l"><i class="bi bi-brush-fill "></i> Enhance your photos
+                                        and videos</li>
+                                    <li class="list-group-item l"><i class="bi bi-instagram"></i> Share on Instagram
+                                    </li>
+                                </ul>
+                                <div class="card-footer text-center">
+                                    <button type="button" class="btn btn-success btn-lg">Select Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card " style="width: 21rem;">
+                                <div class="card-header text-center bg-warning text-white">
+                                    <h3>Semi-pro</h3>
+                                    <h5>$1.99 / month</h5>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item l">Perfect if you're a semi-pro photographer.</li>
+                                    <li class="list-group-item l"><i class="bi bi-brush-fill "></i> Enhance your photos
+                                        and videos</li>
+                                    <li class="list-group-item l"><i class="bi bi-instagram"></i> Share on Instagram
+                                    </li>
+                                    <li class="list-group-item l"><i class="bi bi-gear-fill"></i> Advanced settings</li>
+                                </ul>
+                                <div class="card-footer text-center">
+                                    <button type="button" class="btn btn-warning btn-lg">Select Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="card " style="width: 21rem;">
+                                <div class="card-header text-center bg-danger text-white">
+                                    <h3>Pro</h3>
+                                    <h5>$4.99 / month</h5>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item l">Perfect if you're a pro photographer.</li>
+                                    <li class="list-group-item l"><i class="bi bi-brush-fill "></i> Enhance your photos
+                                        and videos</li>
+                                    <li class="list-group-item l"><i class="bi bi-instagram"></i> Share on Instagram
+                                    </li>
+                                    <li class="list-group-item l"><i class="bi bi-gear-fill"></i> Advanced settings</li>
+                                    <li class="list-group-item l"><i class="bi bi-cloud-fill"></i> Cloud Storage</li>
+                                </ul>
+                                <div class="card-footer text-center">
+                                    <button type="button" class="btn btn-danger btn-lg">Select Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                    <h1 class="hs">Reviews</h1>
+                    <div class="row mt-3">
+                        <div class="col-3">
+                            <figure>
+                                <blockquote class="blockquote">
+                                    <p class="fs-5"><b>"</b>This is the best camera app I have ever tried. I highly
+                                        recommend Cameo! <b>"</b> </p>
+                                </blockquote>
+                                <figcaption class="blockquote-footer mt-2">
+                                    Marc Johnson (June 15 2017 14:35)
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-3">
+                            <figure>
+                                <blockquote class="blockquote">
+                                    <p class="fs-5"><b>"</b>I have tried many different camera apps on the market, but
+                                        with Cameo I am able to use the editing tools, filters and effects that I want
+                                        in a creative and easy way. <b>"</b> </p>
+                                </blockquote>
+                                <figcaption class="blockquote-footer mt-2">
+                                    Anna Foster (September 01 2017 11:19)
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-3">
+                            <figure>
+                                <blockquote class="blockquote">
+                                    <p class="fs-5"><b>"</b>I use the cloud storage feature of Cameo to have a backup of
+                                        all my photos and videos. I find that feature incredibly valuable. <b>"</b> </p>
+                                </blockquote>
+                                <figcaption class="blockquote-footer mt-2 fs-6">
+                                    Tim Stevens (August 12 2017 8:43)
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <div class="col-3">
+                            <figure>
+                                <blockquote class="blockquote">
+                                    <p class="fs-5"><b>"</b>I have never been able to take pictures in the darkness with
+                                        good results before. Now I can with Cameo and I am so happy about that. <b>"</b>
+                                    </p>
+                                </blockquote>
+                                <figcaption class="blockquote-footer mt-2">
+                                    Hanna Eastwood (July 09 2017 19:12)
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="col-2"></div>
+
+
+            </div>
+
+        </div>
+
+        <!--Part 3-->
+        <div class="form">
+
+            <div class="row mt-3">
+
+                <div class="col-2">
+
+                </div>
+                <div class="col-8">
+                    <div class="d-flex flex-column justify-content-center align-items-center mt-5">
+                        <h4 class="hs1 text-white">Sign-up for our newsletter</h4>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <p class="text-white"> Receive the latest news and offers by signing up to our newsletter. </p>
+                        <div class="d-flex">
+                            <div class="input-group mb-3 me-2">
+
+                                <input type="text" class="form-control" placeholder="Firstname Lastname"
+                                    aria-label="Username" aria-describedby="basic-addon1">
+                            </div>
+                            <div class="input-group mb-3">
+
+                                <input type="email" class="form-control" placeholder="mail@example.com"
+                                    aria-label="Username" aria-describedby="basic-addon1">
+                            </div>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label"  for="exampleCheck1" >I have read and accept the <a
+                                    href="#">terms and condition.</a></label>
+                        </div>
+                        <div class="d-flex justify-content-evenly">
+                        <h6 class="fw-normal text-white">You can unsubcribe from the mailing list at any time.</h6>
+                        
+                             <button type="submit" class="btn btn-dark ms-auto ">Sign Up</button>
+                        </div>
+                       
+                    </div>
+
+                </div>
+                <div class="col-2"></div>
+            </div>
+        </div>
+
+
+        <!--Part 4-->
+
+        <div class="row mt-5">
+            <div class="col-2"></div>
+            <div class="col-8">
+                <div class="row">
+                    <div class="col-3">
+                        <h6>Quick Links</h6>
+                        <div class="d-flex flex-column">
+
+                            <a href="#" class="a1">Home</a>
+                            <a href="#" class="a1">
+                                What's new?</a>
+                            <a href="#" class="a1">Support</a>
+                            <a href="#" class="a1">My account</a>
+                            <a href="#" class="a1">
+                                Cancel subscription
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <h6>Information</h6>
+                        <div class="d-flex flex-column">
+
+                            <a href="#" class="a1">About us</a>
+                            <a href="#" class="a1">
+                                Jobs</a>
+                            <a href="#" class="a1">Press info</a>
+                            <a href="#" class="a1">Contact</a>
+                            <a href="#" class="a1">
+                                Partnership
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <h6>Follow us
+                        </h6>
+                        <div class="d-flex flex-column">
+
+                            <a href="#" class="a1"><i class="bi bi-facebook i1"></i> Facebook</a>
+                            <a href="#" class="a1">
+                                <i class="bi bi-instagram i1"></i> Instagram</a>
+                            <a href="#" class="a1"><i class="bi bi-twitter i1"></i> Twitter</a>
+                            <a href="#" class="a1"><i class="bi bi-youtube i1"></i> YouTube</a>
+                            <a href="#" class="a1">
+                                <i class="bi bi-linkedin i1"></i> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <h6>Our location:
+                        </h6>
+                        <div class="d-flex flex-column">
+
+                            <p class="mb-0 fw-bold">Cameo</p>
+                            <p class="mb-0">350 5th Avenue</p>
+                            <p class="mb-0">New York, NY 10118</p>
+                            <a href="#" class="a1"><i class="bi bi-telephone-fill ic"></i>(212) 736-3100</a>
+                            <a href="#" class="a1"><i class="bi bi-envelope-fill ic"></i> info@cameo.com</a>
+
+                        </div>
+                    </div>
+
+
+                </div>
+                <p class="mt-3 fs-5">© 2017 Cameo, Inc. All rights reserved. <a href="#">Terms of use and privacy policy.</a>
+                </p>
+                <!-- Default dropup button -->
+                 <div class="d-flex justify-content-end">
+                <div class="btn-group dropup ">
+                    <button type="button" class="btn btn-secondary ms-auto dropdown-toggle" data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                     <i class="bi bi-translate text-white"></i>  Change Language
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li class="p-1 l1">English</li>
+                        <li class="p-1 l1">Spanish</li>
+                        <li class="p-1 l1">German</li>
+                        <li class="p-1 l1">French</li>
+                    </ul>
+                </div>
+            </div>
+            </div>
+            <div class="col-2"></div>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
